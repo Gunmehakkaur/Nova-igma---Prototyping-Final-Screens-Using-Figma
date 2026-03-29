@@ -1,0 +1,2 @@
+# Nova-igma – Prototyping Final Screens Using Figma
+ The complete design files and documentation for “Nova-igma – Prototyping Final Screens Using Figma” are maintained in a centralized repository. This repository showcases the overall project structure, including all UI screens, components, and prototype links created during the design process.  Below is a representation of the project repository, highlighting the organization of design assets and supporting files used in the development of the Nova-igma interface.
